@@ -1,6 +1,6 @@
 {
   "source": "arxiv-pulse",
-  "generated_at": "2026-11-29T12:20:06Z",
+  "generated_at": "2026-11-30T12:27:00Z",
   "scored": 60,
   "_contract": {
     "owner": "arxiv-pulse (this engine) — owns the arXiv fetch + relevance scoring",
@@ -9,22 +9,22 @@
   },
   "papers": [
     {
-      "t": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "url": "https://arxiv.org/abs/2611.34928",
-      "c": "cs.CL",
-      "s": 0.72
-    },
-    {
-      "t": "Put the World Back: Timestamps Matter in Time Series Reasoning",
-      "url": "https://arxiv.org/abs/2611.34848",
-      "c": "cs.LG",
-      "s": 0.72
-    },
-    {
-      "t": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
-      "url": "https://arxiv.org/abs/2611.34762",
+      "t": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "url": "https://arxiv.org/abs/2611.37906",
       "c": "cs.AI",
-      "s": 0.61
+      "s": 0.99
+    },
+    {
+      "t": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "url": "https://arxiv.org/abs/2611.37917",
+      "c": "cs.CL",
+      "s": 0.83
+    },
+    {
+      "t": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "c": "cs.RO",
+      "s": 0.78
     }
   ]
 }
