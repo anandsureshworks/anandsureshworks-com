@@ -1,6 +1,6 @@
 {
   "source": "arxiv-pulse",
-  "generated_at": "2026-11-30T12:27:00Z",
+  "generated_at": "2026-12-01T12:31:41Z",
   "scored": 60,
   "_contract": {
     "owner": "arxiv-pulse (this engine) — owns the arXiv fetch + relevance scoring",
@@ -9,22 +9,22 @@
   },
   "papers": [
     {
-      "t": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-      "url": "https://arxiv.org/abs/2611.37906",
+      "t": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
+      "url": "https://arxiv.org/abs/2611.41714",
+      "c": "cs.CR",
+      "s": 0.99
+    },
+    {
+      "t": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "url": "https://arxiv.org/abs/2611.41691",
       "c": "cs.AI",
       "s": 0.99
     },
     {
-      "t": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-      "url": "https://arxiv.org/abs/2611.37917",
-      "c": "cs.CL",
+      "t": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "https://arxiv.org/abs/2611.41910",
+      "c": "cs.AI",
       "s": 0.83
-    },
-    {
-      "t": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "url": "https://arxiv.org/abs/2611.37941",
-      "c": "cs.RO",
-      "s": 0.78
     }
   ]
 }
