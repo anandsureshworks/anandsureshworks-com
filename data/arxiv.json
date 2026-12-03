@@ -1,6 +1,6 @@
 {
   "source": "arxiv-pulse",
-  "generated_at": "2026-12-01T12:31:41Z",
+  "generated_at": "2026-12-03T12:20:06Z",
   "scored": 60,
   "_contract": {
     "owner": "arxiv-pulse (this engine) — owns the arXiv fetch + relevance scoring",
@@ -9,22 +9,22 @@
   },
   "papers": [
     {
-      "t": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
-      "url": "https://arxiv.org/abs/2611.41714",
-      "c": "cs.CR",
-      "s": 0.99
+      "t": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+      "url": "https://arxiv.org/abs/2612.04162",
+      "c": "cs.RO",
+      "s": 0.78
     },
     {
-      "t": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
-      "url": "https://arxiv.org/abs/2611.41691",
-      "c": "cs.AI",
-      "s": 0.99
+      "t": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "url": "https://arxiv.org/abs/2612.04258",
+      "c": "cs.LG",
+      "s": 0.72
     },
     {
-      "t": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "url": "https://arxiv.org/abs/2611.41910",
-      "c": "cs.AI",
-      "s": 0.83
+      "t": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338",
+      "c": "cs.CV",
+      "s": 0.67
     }
   ]
 }
