@@ -1,6 +1,6 @@
 {
   "source": "arxiv-pulse",
-  "generated_at": "2026-12-07T12:20:05Z",
+  "generated_at": "2026-12-08T12:20:06Z",
   "scored": 60,
   "_contract": {
     "owner": "arxiv-pulse (this engine) — owns the arXiv fetch + relevance scoring",
@@ -9,22 +9,22 @@
   },
   "papers": [
     {
-      "t": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
-      "url": "https://arxiv.org/abs/2612.07863",
-      "c": "cs.CL",
-      "s": 0.78
+      "t": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+      "url": "https://arxiv.org/abs/2612.11599",
+      "c": "cs.AI",
+      "s": 0.67
     },
     {
-      "t": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
-      "url": "https://arxiv.org/abs/2612.07780",
-      "c": "cs.AI",
-      "s": 0.72
-    },
-    {
-      "t": "AI Agents Can Self-Govern",
-      "url": "https://arxiv.org/abs/2612.07908",
-      "c": "cs.AI",
+      "t": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "url": "https://arxiv.org/abs/2612.11607",
+      "c": "cs.CR",
       "s": 0.61
+    },
+    {
+      "t": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "https://arxiv.org/abs/2612.11710",
+      "c": "cs.CV",
+      "s": 0.56
     }
   ]
 }
