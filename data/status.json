@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T12:40:14.617321+00:00",
+  "generated_at": "2026-12-08T12:40:43.092222+00:00",
   "checks": {
     "rca_mechanisms": {
-      "pass": 29,
+      "pass": 28,
       "total": 30,
-      "verified_at": "2026-12-07T12:40:14.540494+00:00"
+      "verified_at": "2026-12-08T12:40:43.016802+00:00"
     },
     "dirty_trees": {
       "dirty": 0,
       "total": 15,
-      "verified_at": "2026-12-07T12:40:06.241365+00:00"
+      "verified_at": "2026-12-08T12:40:34.533245+00:00"
     },
     "engines": {
       "live": 18,
