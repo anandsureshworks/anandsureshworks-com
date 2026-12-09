@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T12:24:55.825754+00:00",
+  "generated_at": "2026-12-09T12:10:34.404335+00:00",
   "policy": "deny-by-default",
   "tls_only": true,
   "plaintext_http": 0,
-  "endpoints_managed": 1611,
+  "endpoints_managed": 1526,
   "engine_live": true,
   "note": "Curated aggregate posture only \u2014 no addresses, processes, ports, or connection detail is ever published."
 }
