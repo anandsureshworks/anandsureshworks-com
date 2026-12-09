@@ -1,6 +1,6 @@
 {
   "source": "arxiv-pulse",
-  "generated_at": "2026-12-08T12:20:06Z",
+  "generated_at": "2026-12-09T12:22:09Z",
   "scored": 60,
   "_contract": {
     "owner": "arxiv-pulse (this engine) — owns the arXiv fetch + relevance scoring",
@@ -9,22 +9,22 @@
   },
   "papers": [
     {
-      "t": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
-      "url": "https://arxiv.org/abs/2612.11599",
-      "c": "cs.AI",
-      "s": 0.67
-    },
-    {
-      "t": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
-      "url": "https://arxiv.org/abs/2612.11607",
+      "t": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+      "url": "https://arxiv.org/abs/2612.13458",
       "c": "cs.CR",
-      "s": 0.61
+      "s": 0.99
     },
     {
-      "t": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "url": "https://arxiv.org/abs/2612.11710",
-      "c": "cs.CV",
-      "s": 0.56
+      "t": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+      "url": "https://arxiv.org/abs/2612.13578",
+      "c": "cs.CR",
+      "s": 0.99
+    },
+    {
+      "t": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673",
+      "c": "cs.LG",
+      "s": 0.83
     }
   ]
 }
